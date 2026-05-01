@@ -1,0 +1,4 @@
+model,recall_airplane,recall_automobile,recall_bird,recall_cat,recall_deer,recall_dog,recall_frog,recall_horse,recall_ship,recall_truck
+Deep MLP,0.402,0.446,0.256,0.15,0.34,0.25,0.676,0.48,0.608,0.562
+Scratch CNN,0.528,0.808,0.39,0.284,0.42,0.448,0.752,0.656,0.712,0.602
+Transfer ResNet18,0.924,0.948,0.786,0.724,0.784,0.864,0.914,0.9,0.876,0.92

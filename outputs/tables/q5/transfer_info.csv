@@ -1,0 +1,2 @@
+pretrained_status,fine_tuned_layers
+imagenet_pretrained,layer4 + fc

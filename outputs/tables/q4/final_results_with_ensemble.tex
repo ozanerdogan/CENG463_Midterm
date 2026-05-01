@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrrrrrrrrllrl}
+\toprule
+method & n_clusters_found & noise_fraction & silhouette & calinski_harabasz & davies_bouldin & ARI & NMI & FMI & selected_k & selected_components & selected_eps & min_samples & selection_rule & covariance_type & n_base_clusterings & ensemble_method \\
+\midrule
+K-Means & 15 & 0.0000 & 0.1583 & 107.0772 & 1.5508 & 0.5683 & 0.6882 & 0.6141 & 15.0000 & NaN & NaN & NaN & max silhouette & NaN & NaN & NaN \\
+GMM Diagonal Covariance & 15 & 0.0000 & 0.1021 & 78.8833 & 2.3093 & 0.4906 & 0.6324 & 0.5390 & NaN & 15.0000 & NaN & NaN & min BIC & diag & NaN & NaN \\
+DBSCAN & 2 & 0.0145 & 0.5846 & 36.8154 & 3.1330 & 0.0001 & 0.0072 & 0.3111 & NaN & NaN & 8.1377 & 5.0000 & max silhouette among valid & NaN & NaN & NaN \\
+Agglomerative Ward & 15 & 0.0000 & 0.1467 & 101.0657 & 1.5588 & 0.6694 & 0.7894 & 0.7062 & 15.0000 & NaN & NaN & NaN & max silhouette & NaN & NaN & NaN \\
+Cluster Ensemble & 10 & 0.0000 & 0.1333 & 109.9488 & 1.8087 & 0.5185 & 0.6757 & 0.5863 & NaN & NaN & NaN & NaN & NaN & NaN & 7.0000 & co-association + agglomerative \\
+\bottomrule
+\end{tabular}

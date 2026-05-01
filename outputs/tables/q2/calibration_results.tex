@@ -1,0 +1,10 @@
+\begin{tabular}{llrrrrrrr}
+\toprule
+model & calibration_method & brier_score & precision & recall & f1_macro & roc_auc & pr_auc & balanced_accuracy \\
+\midrule
+XGBoost scale_pos_weight & isotonic & 0.0005 & 0.9146 & 0.7653 & 0.9165 & 0.9769 & 0.8573 & 0.8826 \\
+XGBoost scale_pos_weight & sigmoid & 0.0005 & 0.8438 & 0.8265 & 0.9174 & 0.9787 & 0.8562 & 0.9131 \\
+Random Forest Balanced & isotonic & 0.0005 & 0.8144 & 0.8061 & 0.9050 & 0.9601 & 0.8240 & 0.9029 \\
+Random Forest Balanced & sigmoid & 0.0006 & 0.8372 & 0.7347 & 0.8911 & 0.9674 & 0.8152 & 0.8672 \\
+\bottomrule
+\end{tabular}

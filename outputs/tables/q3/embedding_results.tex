@@ -1,0 +1,18 @@
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+method & fit_transform_time_seconds & knn_cv_accuracy_mean & knn_cv_accuracy_std & trustworthiness & continuity & kruskal_stress & perplexity & n_neighbors & min_dist \\
+\midrule
+PCA & 0.204582 & 0.516000 & 0.011671 & NaN & NaN & NaN & NaN & NaN & NaN \\
+Kernel PCA RBF & 1.047830 & 0.504333 & 0.012229 & NaN & NaN & NaN & NaN & NaN & NaN \\
+t-SNE perplexity=5 & 15.179252 & 0.774667 & 0.015107 & 0.972992 & 0.967658 & 0.320314 & 5.000000 & NaN & NaN \\
+t-SNE perplexity=30 & 18.232176 & 0.774667 & 0.017932 & 0.979073 & 0.972690 & 0.317140 & 30.000000 & NaN & NaN \\
+t-SNE perplexity=50 & 20.162041 & 0.773333 & 0.020221 & 0.979310 & 0.974395 & 0.317294 & 50.000000 & NaN & NaN \\
+UMAP n=10 min_dist=0.0 & 39.618287 & 0.756000 & 0.025983 & 0.975962 & 0.969482 & 0.414228 & NaN & 10.000000 & 0.000000 \\
+UMAP n=10 min_dist=0.1 & 21.793690 & 0.760333 & 0.020907 & 0.976705 & 0.972315 & 0.394542 & NaN & 10.000000 & 0.100000 \\
+UMAP n=10 min_dist=0.5 & 21.826006 & 0.732333 & 0.015762 & 0.970513 & 0.978443 & 0.343652 & NaN & 10.000000 & 0.500000 \\
+UMAP n=30 min_dist=0.0 & 25.336680 & 0.734667 & 0.010873 & 0.976602 & 0.972136 & 0.427863 & NaN & 30.000000 & 0.000000 \\
+UMAP n=30 min_dist=0.1 & 26.119089 & 0.729333 & 0.009104 & 0.976579 & 0.975436 & 0.388572 & NaN & 30.000000 & 0.100000 \\
+UMAP n=30 min_dist=0.5 & 25.301981 & 0.714667 & 0.019102 & 0.969413 & 0.981196 & 0.330034 & NaN & 30.000000 & 0.500000 \\
+Autoencoder & 5.592989 & 0.654000 & 0.016620 & NaN & NaN & NaN & NaN & NaN & NaN \\
+\bottomrule
+\end{tabular}

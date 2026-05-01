@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+data/creditcard.csv
+data/cifar-10-batches-py/
+data/cifar-10-python.tar.gz
+data/FashionMNIST/
+data/raw/
+
+*.zip

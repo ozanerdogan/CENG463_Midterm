@@ -1,0 +1,4 @@
+method,test_reconstruction_mse
+PCA,0.04613078758120537
+Kernel PCA RBF,0.04613411799073219
+Autoencoder,0.029179055243730545

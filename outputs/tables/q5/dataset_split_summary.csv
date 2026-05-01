@@ -1,0 +1,6 @@
+split,n_samples
+train,12000
+validation,3000
+tune_train,4000
+tune_validation,1000
+test,5000

@@ -1,0 +1,46 @@
+model_1,model_2,test,statistic,p_value,significant_at_0.05
+Linear Regression,RidgeCV,Wilcoxon signed-rank,22.0,0.0301513671875,True
+Linear Regression,LassoCV,Wilcoxon signed-rank,53.0,0.7197265625,False
+Linear Regression,ElasticNetCV,Wilcoxon signed-rank,50.0,0.5994873046875,False
+Linear Regression,HuberRegressor,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+Linear Regression,XGBoost Regressor,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+Linear Regression,Ridge Polynomial Degree 2,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+Linear Regression,Ridge Polynomial Degree 3,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+Linear Regression,Ridge Interaction Terms,Wilcoxon signed-rank,1.0,0.0001220703125,True
+Linear Regression,Log Target RidgeCV,Wilcoxon signed-rank,15.0,0.00836181640625,True
+RidgeCV,LassoCV,Wilcoxon signed-rank,52.0,0.67877197265625,False
+RidgeCV,ElasticNetCV,Wilcoxon signed-rank,55.0,0.803955078125,False
+RidgeCV,HuberRegressor,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+RidgeCV,XGBoost Regressor,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+RidgeCV,Ridge Polynomial Degree 2,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+RidgeCV,Ridge Polynomial Degree 3,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+RidgeCV,Ridge Interaction Terms,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+RidgeCV,Log Target RidgeCV,Wilcoxon signed-rank,15.0,0.00836181640625,True
+LassoCV,ElasticNetCV,Wilcoxon signed-rank,55.0,0.803955078125,False
+LassoCV,HuberRegressor,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+LassoCV,XGBoost Regressor,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+LassoCV,Ridge Polynomial Degree 2,Wilcoxon signed-rank,15.0,0.00836181640625,True
+LassoCV,Ridge Polynomial Degree 3,Wilcoxon signed-rank,15.0,0.00836181640625,True
+LassoCV,Ridge Interaction Terms,Wilcoxon signed-rank,16.0,0.01025390625,True
+LassoCV,Log Target RidgeCV,Wilcoxon signed-rank,15.0,0.00836181640625,True
+ElasticNetCV,HuberRegressor,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+ElasticNetCV,XGBoost Regressor,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+ElasticNetCV,Ridge Polynomial Degree 2,Wilcoxon signed-rank,15.0,0.00836181640625,True
+ElasticNetCV,Ridge Polynomial Degree 3,Wilcoxon signed-rank,15.0,0.00836181640625,True
+ElasticNetCV,Ridge Interaction Terms,Wilcoxon signed-rank,16.0,0.01025390625,True
+ElasticNetCV,Log Target RidgeCV,Wilcoxon signed-rank,15.0,0.00836181640625,True
+HuberRegressor,XGBoost Regressor,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+HuberRegressor,Ridge Polynomial Degree 2,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+HuberRegressor,Ridge Polynomial Degree 3,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+HuberRegressor,Ridge Interaction Terms,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+HuberRegressor,Log Target RidgeCV,Wilcoxon signed-rank,54.0,0.76153564453125,False
+XGBoost Regressor,Ridge Polynomial Degree 2,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+XGBoost Regressor,Ridge Polynomial Degree 3,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+XGBoost Regressor,Ridge Interaction Terms,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+XGBoost Regressor,Log Target RidgeCV,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+Ridge Polynomial Degree 2,Ridge Polynomial Degree 3,Wilcoxon signed-rank,1.0,0.0001220703125,True
+Ridge Polynomial Degree 2,Ridge Interaction Terms,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+Ridge Polynomial Degree 2,Log Target RidgeCV,Wilcoxon signed-rank,15.0,0.00836181640625,True
+Ridge Polynomial Degree 3,Ridge Interaction Terms,Wilcoxon signed-rank,0.0,6.103515625e-05,True
+Ridge Polynomial Degree 3,Log Target RidgeCV,Wilcoxon signed-rank,15.0,0.00836181640625,True
+Ridge Interaction Terms,Log Target RidgeCV,Wilcoxon signed-rank,15.0,0.00836181640625,True

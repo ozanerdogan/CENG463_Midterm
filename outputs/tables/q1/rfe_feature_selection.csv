@@ -1,0 +1,9 @@
+feature,selected,ranking
+MedInc,True,1
+AveRooms,True,1
+AveBedrms,True,1
+Longitude,True,1
+Latitude,True,1
+HouseAge,False,2
+AveOccup,False,3
+Population,False,4

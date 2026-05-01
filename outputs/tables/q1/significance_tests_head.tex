@@ -1,0 +1,26 @@
+\begin{tabular}{lllrrr}
+\toprule
+model_1 & model_2 & test & statistic & p_value & significant_at_0.05 \\
+\midrule
+Linear Regression & HuberRegressor & Wilcoxon signed-rank & 0.0000 & 0.0001 & True \\
+Linear Regression & Ridge Polynomial Degree 3 & Wilcoxon signed-rank & 0.0000 & 0.0001 & True \\
+Linear Regression & Ridge Polynomial Degree 2 & Wilcoxon signed-rank & 0.0000 & 0.0001 & True \\
+Linear Regression & XGBoost Regressor & Wilcoxon signed-rank & 0.0000 & 0.0001 & True \\
+RidgeCV & XGBoost Regressor & Wilcoxon signed-rank & 0.0000 & 0.0001 & True \\
+RidgeCV & Ridge Polynomial Degree 2 & Wilcoxon signed-rank & 0.0000 & 0.0001 & True \\
+RidgeCV & Ridge Polynomial Degree 3 & Wilcoxon signed-rank & 0.0000 & 0.0001 & True \\
+RidgeCV & HuberRegressor & Wilcoxon signed-rank & 0.0000 & 0.0001 & True \\
+RidgeCV & Ridge Interaction Terms & Wilcoxon signed-rank & 0.0000 & 0.0001 & True \\
+ElasticNetCV & XGBoost Regressor & Wilcoxon signed-rank & 0.0000 & 0.0001 & True \\
+HuberRegressor & XGBoost Regressor & Wilcoxon signed-rank & 0.0000 & 0.0001 & True \\
+HuberRegressor & Ridge Polynomial Degree 2 & Wilcoxon signed-rank & 0.0000 & 0.0001 & True \\
+ElasticNetCV & HuberRegressor & Wilcoxon signed-rank & 0.0000 & 0.0001 & True \\
+LassoCV & XGBoost Regressor & Wilcoxon signed-rank & 0.0000 & 0.0001 & True \\
+LassoCV & HuberRegressor & Wilcoxon signed-rank & 0.0000 & 0.0001 & True \\
+HuberRegressor & Ridge Polynomial Degree 3 & Wilcoxon signed-rank & 0.0000 & 0.0001 & True \\
+Ridge Polynomial Degree 2 & Ridge Interaction Terms & Wilcoxon signed-rank & 0.0000 & 0.0001 & True \\
+Ridge Polynomial Degree 3 & Ridge Interaction Terms & Wilcoxon signed-rank & 0.0000 & 0.0001 & True \\
+XGBoost Regressor & Ridge Interaction Terms & Wilcoxon signed-rank & 0.0000 & 0.0001 & True \\
+XGBoost Regressor & Log Target RidgeCV & Wilcoxon signed-rank & 0.0000 & 0.0001 & True \\
+\bottomrule
+\end{tabular}

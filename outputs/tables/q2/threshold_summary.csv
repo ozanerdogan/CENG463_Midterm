@@ -1,0 +1,2 @@
+best_model,best_threshold_f1,best_f1
+XGBoost scale_pos_weight,0.9530995,0.8393782383414691

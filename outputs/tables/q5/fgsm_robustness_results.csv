@@ -1,0 +1,4 @@
+model,epsilon,clean_accuracy_on_attack_loader,fgsm_accuracy,accuracy_drop
+Deep MLP,0.03,0.417,0.3032,0.1138
+Scratch CNN,0.03,0.56,0.3382,0.2218
+Transfer ResNet18,0.03,0.864,0.07,0.794
